@@ -1,0 +1,18 @@
+{
+  "title": "Taskade yearly plans (CYBER)",
+  "url": "https://www.taskade.com/pricing",
+  "price": 84,
+  "list_price": 120,
+  "currency": "USD",
+  "merchant": "Taskade",
+  "timestamp_utc": "2026-12-03T22:50:00Z",
+  "in_stock": true,
+  "price_evidence": "vendor_listed_yearly_pricing_and_promo_code",
+  "discount_percent": 30,
+  "category": "software_saas",
+  "promotion": {
+    "code": "CYBER",
+    "terms": "30% off the first invoice on yearly plans for new subscribers. Yearly plans qualify. Max monthly also meets the $70 minimum. Monthly Starter, Pro, and Business do not. Enterprise and one-time license do not.",
+    "expires_utc": "2027-01-01T08:00:00Z"
+  }
+}
