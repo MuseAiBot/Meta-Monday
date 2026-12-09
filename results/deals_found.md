@@ -21,7 +21,7 @@ This file is a review queue, not a purchase list. It should contain only evidenc
 - Comparison or historical price: Standard yearly list pricing at https://www.taskade.com/pricing
 - Discount/value calculation: 30% off first invoice (meets 15% minimum in `config.json`)
 - Stock status: In stock (self-serve checkout)
-- Promotion terms and expiry: New subscribers only. Yearly plans qualify. Max monthly also meets the $70 minimum. Monthly Starter, Pro, and Business do not. Enterprise and one-time license do not. Code `CYBER`. Ends **December 31, 2026** (2027-01-01 08:00 UTC). Limited uses (500).
+- Promotion terms and expiry: New subscribers only. Yearly plans qualify. Monthly Starter, Pro, and Business do not. Code `CYBER`. Ends **December 31, 2026** (2027-01-01 08:00 UTC).
 - UTC verification timestamp: `2026-12-03T22:50:00Z`
 - Evidence links or excerpts: Vendor pricing page; machine-readable record at `data/deals/taskade-cyber.json`
 - Verification status: `needs_live_check` (promo applied at checkout; run `python3 scripts/main.py verify --deal-json data/deals/taskade-cyber.json` locally)
