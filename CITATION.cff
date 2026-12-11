@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use Meta-Monday, please cite it as below."
+type: software
+title: Meta-Monday
+version: 0.1.0
+date-released: 2026-12-10
+abstract: "Verify and compare Black Friday and Cyber Monday deals with a static front end and Python planning toolkit."
+authors:
+  - name: MuseAiBot
+    affiliation: Muse AI
+repository-code: "https://github.com/MuseAiBot/Meta-Monday"
+url: "https://museaibot.github.io/Meta-Monday/"
+license: MIT
+keywords:
+  - black-friday
+  - deals
+  - muse-ai
+  - museai
+  - shopping
+  - museaiagent
+  - museaiagentic
+  - museaiagents
