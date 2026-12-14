@@ -1,5 +1,5 @@
 <div align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7c5cfc,100:f472b6&height=180&section=header&text=Meta-Monday&fontSize=42&fontColor=ffffff&animation=fadeIn" alt="Meta-Monday banner" />
+
 # Meta-Monday
 ![Meta Monday hero banner](assets/hero.svg)
 > Verify and compare Black Friday and Cyber Monday deals with a static front end and Python planning toolkit.
